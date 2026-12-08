@@ -1,0 +1,6 @@
+@RaizesApi.Api_HostAddress = http://localhost:5183
+
+GET {{RaizesApi.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
